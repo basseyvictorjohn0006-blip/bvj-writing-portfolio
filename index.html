@@ -8,10 +8,12 @@
   <title>Bassey Victor John | Writer & Storyteller</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
       <a class="brand" href="#home" aria-label="Bassey Victor John home">BVJ<span>.</span></a>
@@ -19,63 +21,65 @@
         <span></span><span></span><span></span>
       </button>
       <div class="nav-links" id="nav-links">
-        <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
         <a href="#work">Portfolio</a>
-        <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+        <a href="#process">Process</a>
+        <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
   </header>
 
-  <main>
+  <main id="main">
+    <!-- HERO -->
     <section class="hero dark-section" id="home">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> WRITER & CREATIVE STORYTELLER</p>
-          <h1>Words that inform.<br>Stories that <em>connect.</em><br>Content that works.</h1>
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Writer &amp; creative storyteller</p>
+          <h1>Words that inform.<br> Stories that <em>connect.</em><br> Content that works.</h1>
           <p class="hero-intro">I'm Bassey Victor John. I create thoughtful, research-led content and persuasive writing that helps ideas reach the right people.</p>
           <div class="hero-actions">
-            <a class="button button-gold" href="#work">Explore my work <span>↗</span></a>
-            <a class="text-link light-link" href="#about">Get to know me <span>↓</span></a>
+            <a class="button button-gold" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="text-link light-link" href="#about">Get to know me <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <div class="hero-aside">
+        <div class="hero-aside" aria-hidden="true">
           <div class="monogram">BVJ</div>
-          <p class="aside-caption">CONTENT · COPY · STORIES</p>
-          <div class="aside-rule"></div>
           <p class="aside-note">Clear thinking.<br>Careful research.<br>Purposeful writing.</p>
         </div>
       </div>
       <div class="hero-bottom container">
-        <span>BASED IN NIGERIA</span>
-        <span>WORKING WITH IDEAS, PEOPLE & BUSINESSES</span>
+        <span>Based in Nigeria</span>
+        <span>Content · Copy · Stories</span>
       </div>
     </section>
 
-    <section class="intro section-light" id="about">
+    <!-- ABOUT -->
+    <section class="section section-light" id="about">
       <div class="container two-column">
-        <div>
-          <p class="eyebrow dark-eyebrow">01 / A LITTLE ABOUT ME</p>
+        <header class="section-intro">
+          <p class="eyebrow dark-eyebrow"><span class="eyebrow-num">01</span>About</p>
           <h2>Good writing begins with <em>understanding.</em></h2>
-        </div>
+        </header>
         <div class="body-copy">
-          <p>I'm a writer with interests across content writing, copywriting, SEO, ghostwriting and technical communication. My approach starts with understanding the subject, the audience and the purpose behind every piece.</p>
-          <p>I bring research, analytical thinking and storytelling together to make complex ideas easier to understand and important messages easier to act on.</p>
-          <a class="text-link dark-link" href="#contact">Let's discuss a project <span>↗</span></a>
+          <p class="lead">I'm a writer working across content writing, copywriting, SEO, ghostwriting and technical communication.</p>
+          <p>Every piece starts with understanding three things: the subject, the audience and the purpose behind it.</p>
+          <p>I bring research, analytical thinking and storytelling together to make complex ideas easier to understand, and important messages easier to act on.</p>
+          <a class="text-link dark-link" href="#contact">Let's discuss a project <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
 
-    <section class="services dark-section" id="services">
+    <!-- SERVICES -->
+    <section class="section dark-section" id="services">
       <div class="container">
-        <div class="section-heading">
+        <header class="section-heading">
           <div>
-            <p class="eyebrow"><span>02</span> / WHAT I DO</p>
-            <h2>Writing services built<br>around <em>your objectives.</em></h2>
+            <p class="eyebrow"><span class="eyebrow-num">02</span>Services</p>
+            <h2>Writing services built around <em>your objectives.</em></h2>
           </div>
           <p class="section-note">From useful educational content to persuasive brand communication, each format serves a clear purpose.</p>
-        </div>
+        </header>
         <div class="service-grid">
           <article class="service-card"><span class="card-number">01</span><h3>Content Writing</h3><p>Informative articles, blog posts and web content that make ideas clear and useful to readers.</p></article>
           <article class="service-card"><span class="card-number">02</span><h3>SEO Writing</h3><p>Search-focused content shaped around audience intent, useful information and readable structure.</p></article>
@@ -87,58 +91,145 @@
       </div>
     </section>
 
-    <section class="work section-light" id="work">
+    <!-- WORK -->
+    <section class="section section-light" id="work">
       <div class="container">
-        <div class="section-heading work-heading">
+        <header class="section-heading work-heading">
           <div>
-            <p class="eyebrow dark-eyebrow">03 / SELECTED WORK</p>
-            <h2>A closer look at<br>what I <em>create.</em></h2>
+            <p class="eyebrow dark-eyebrow"><span class="eyebrow-num">03</span>Selected work</p>
+            <h2>A closer look at what I <em>create.</em></h2>
           </div>
-          <p class="section-note">A selection of writing samples and creative projects. Individual work pages and links will be added as the portfolio develops.</p>
-        </div>
+          <p class="section-note">A selection of writing samples and creative projects. Each sample below opens in Google Docs.</p>
+        </header>
         <div class="work-grid">
           <article class="work-card work-featured">
-            <div class="work-art art-one"><span>01 / CONTENT & SEO</span><strong>Research.<br>Clarity.<br>Relevance.</strong></div>
-            <div class="work-meta"><div><p class="work-type">ARTICLE WRITING</p><h3>Articles & SEO Content</h3></div><span class="work-arrow">↗</span></div>
-            <p>Educational articles, search-focused content and thought leadership.</p>
+            <div class="work-art art-one"><span>Content &amp; SEO</span><strong>Research.<br>Clarity.<br>Relevance.</strong></div>
+            <div class="work-body">
+              <p class="work-type">Article writing</p>
+              <h3>Articles &amp; SEO Content</h3>
+              <p>Educational articles, search-focused content and thought leadership.</p>
+            </div>
           </article>
           <article class="work-card">
-            <div class="work-art art-two"><span>02 / BRAND COMMUNICATION</span><strong>Words with<br>a purpose.</strong></div>
-            <div class="work-meta"><div><p class="work-type">COPYWRITING</p><h3>Campaigns & Copy</h3></div><span class="work-arrow">↗</span></div>
-            <p>Landing pages, advertisements, video scripts and email campaigns.</p>
+            <div class="work-art art-two"><span>Brand communication</span><strong>Words with<br>a purpose.</strong></div>
+            <div class="work-body">
+              <p class="work-type">Copywriting</p>
+              <h3>Campaigns &amp; Copy</h3>
+              <p>Landing pages, advertisements, video scripts and email campaigns.</p>
+            </div>
           </article>
           <article class="work-card">
-            <div class="work-art art-three"><span>03 / CREATIVE WRITING</span><strong>Stories<br>that stay.</strong></div>
-            <div class="work-meta"><div><p class="work-type">SCREENWRITING</p><h3>Fiction & Screenplays</h3></div><span class="work-arrow">↗</span></div>
-            <p>Original story concepts and screenwriting across multiple genres.</p>
+            <div class="work-art art-three"><span>Creative writing</span><strong>Stories<br>that stay.</strong></div>
+            <div class="work-body">
+              <p class="work-type">Screenwriting</p>
+              <h3>Fiction &amp; Screenplays</h3>
+              <p>Original story concepts and screenwriting across multiple genres.</p>
+            </div>
           </article>
         </div>
-        <p class="portfolio-note">Portfolio samples will be linked here. No client results or testimonials are claimed on this draft website.</p>
+        <h3 class="samples-heading">Writing samples</h3>
+        <ol class="sample-list">
+          <li class="sample-card">
+            <span class="sample-number">01</span>
+            <div class="sample-body">
+              <h4>Writing sample 1</h4>
+              <a class="text-link dark-link" href="https://docs.google.com/document/d/14u46dj1oOIrdTFdP3Ollc8ABNOsE7-yC/view" target="_blank" rel="noopener noreferrer" aria-label="Writing sample 1, read on Google Docs (opens in a new tab)">Read on Google Docs <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="sample-card">
+            <span class="sample-number">02</span>
+            <div class="sample-body">
+              <h4>Writing sample 2</h4>
+              <a class="text-link dark-link" href="https://docs.google.com/document/d/1I3_G5LI3FdT8Y3FC_T2fq0zAP_hrD6A6/view" target="_blank" rel="noopener noreferrer" aria-label="Writing sample 2, read on Google Docs (opens in a new tab)">Read on Google Docs <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="sample-card">
+            <span class="sample-number">03</span>
+            <div class="sample-body">
+              <h4>Writing sample 3</h4>
+              <a class="text-link dark-link" href="https://docs.google.com/document/d/1Qc1E4IFj5AJkHkhgBmhEwGZNN17njSeO/view" target="_blank" rel="noopener noreferrer" aria-label="Writing sample 3, read on Google Docs (opens in a new tab)">Read on Google Docs <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="sample-card">
+            <span class="sample-number">04</span>
+            <div class="sample-body">
+              <h4>Writing sample 4</h4>
+              <a class="text-link dark-link" href="https://docs.google.com/document/d/1MRIta1YFaOIlHUnNr6r1is8EmGHNwz44/view" target="_blank" rel="noopener noreferrer" aria-label="Writing sample 4, read on Google Docs (opens in a new tab)">Read on Google Docs <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="sample-card">
+            <span class="sample-number">05</span>
+            <div class="sample-body">
+              <h4>Writing sample 5</h4>
+              <a class="text-link dark-link" href="https://docs.google.com/document/d/1RpMQcIpaW6RzMcrsrgPbLrsnOw1trTDR/view" target="_blank" rel="noopener noreferrer" aria-label="Writing sample 5, read on Google Docs (opens in a new tab)">Read on Google Docs <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="sample-card">
+            <span class="sample-number">06</span>
+            <div class="sample-body">
+              <h4>Writing sample 6</h4>
+              <a class="text-link dark-link" href="https://docs.google.com/document/d/1PX12i_YnhvCDmuZgIFcSMRJkKujlkZY7/view" target="_blank" rel="noopener noreferrer" aria-label="Writing sample 6, read on Google Docs (opens in a new tab)">Read on Google Docs <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="sample-card">
+            <span class="sample-number">07</span>
+            <div class="sample-body">
+              <h4>Writing sample 7</h4>
+              <a class="text-link dark-link" href="https://docs.google.com/document/d/1hD3xepspQZUXacV5GWQNErHeqoJ3IUNu/view" target="_blank" rel="noopener noreferrer" aria-label="Writing sample 7, read on Google Docs (opens in a new tab)">Read on Google Docs <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="sample-card">
+            <span class="sample-number">08</span>
+            <div class="sample-body">
+              <h4>Writing sample 8</h4>
+              <a class="text-link dark-link" href="https://docs.google.com/document/d/1fj4Fqqkf8QdS-FyiACIdVzk1NWea0M1G/view" target="_blank" rel="noopener noreferrer" aria-label="Writing sample 8, read on Google Docs (opens in a new tab)">Read on Google Docs <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="sample-card">
+            <span class="sample-number">09</span>
+            <div class="sample-body">
+              <h4>Writing sample 9</h4>
+              <a class="text-link dark-link" href="https://docs.google.com/document/d/1Yt3Yx0Nuj_SRfizio6giEQUTkN6pGtGj/view" target="_blank" rel="noopener noreferrer" aria-label="Writing sample 9, read on Google Docs (opens in a new tab)">Read on Google Docs <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="sample-card">
+            <span class="sample-number">10</span>
+            <div class="sample-body">
+              <h4>Writing sample 10</h4>
+              <a class="text-link dark-link" href="https://docs.google.com/document/d/1k4d5wvdZu7fWfOKar-NCExrPdyE6cVEn/view" target="_blank" rel="noopener noreferrer" aria-label="Writing sample 10, read on Google Docs (opens in a new tab)">Read on Google Docs <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+        </ol>
+        <p class="note">Samples open in Google Docs. No client results or testimonials are claimed on this draft website.</p>
       </div>
     </section>
 
-    <section class="approach dark-section">
-      <div class="container approach-grid">
-        <div>
-          <p class="eyebrow"><span>04</span> / HOW I WORK</p>
-          <h2>Thoughtful work.<br><em>Clear process.</em></h2>
-        </div>
-        <div class="process-list">
-          <div class="process-item"><span>01</span><div><h3>Understand</h3><p>Clarify the brief, audience, subject and desired outcome.</p></div></div>
-          <div class="process-item"><span>02</span><div><h3>Research</h3><p>Gather relevant information and establish a sound direction.</p></div></div>
-          <div class="process-item"><span>03</span><div><h3>Create</h3><p>Develop the content with structure, accuracy and the right voice.</p></div></div>
-          <div class="process-item"><span>04</span><div><h3>Refine</h3><p>Edit carefully and prepare the work for its intended use.</p></div></div>
-        </div>
+    <!-- PROCESS -->
+    <section class="section dark-section" id="process">
+      <div class="container">
+        <header class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-num">04</span>How I work</p>
+            <h2>Thoughtful work. <em>Clear process.</em></h2>
+          </div>
+        </header>
+        <ol class="process-list">
+          <li class="process-item"><span class="process-num">01</span><h3>Understand</h3><p>Clarify the brief, audience, subject and desired outcome.</p></li>
+          <li class="process-item"><span class="process-num">02</span><h3>Research</h3><p>Gather relevant information and establish a sound direction.</p></li>
+          <li class="process-item"><span class="process-num">03</span><h3>Create</h3><p>Develop the content with structure, accuracy and the right voice.</p></li>
+          <li class="process-item"><span class="process-num">04</span><h3>Refine</h3><p>Edit carefully and prepare the work for its intended use.</p></li>
+        </ol>
       </div>
     </section>
 
-    <section class="contact section-light" id="contact">
+    <!-- CONTACT -->
+    <section class="section section-light contact" id="contact">
       <div class="container contact-inner">
-        <p class="eyebrow dark-eyebrow">05 / CONTACT</p>
-        <h2>Have an idea worth<br><em>putting into words?</em></h2>
-        <p>I'm building connections with people and teams who value clear, thoughtful communication. Get in touch to discuss a project.</p>
-        <a class="button button-dark" href="mailto:YOUR_EMAIL@example.com">Start a conversation <span>↗</span></a>
-        <p class="contact-placeholder">Email and professional profile links will be updated before publication.</p>
+        <p class="eyebrow dark-eyebrow"><span class="eyebrow-num">05</span>Contact</p>
+        <h2>Have an idea worth <em>putting into words?</em></h2>
+        <p class="contact-text">I'm building connections with people and teams who value clear, thoughtful communication. Get in touch to discuss a project.</p>
+        <a class="button button-dark" href="mailto:YOUR_EMAIL@example.com">Start a conversation <span aria-hidden="true">↗</span></a>
+        <p class="note">Email and professional profile links will be updated before publication.</p>
       </div>
     </section>
   </main>
@@ -147,7 +238,7 @@
     <div class="container footer-inner">
       <a class="brand footer-brand" href="#home">BVJ<span>.</span></a>
       <p>© <span id="year"></span> Bassey Victor John. All rights reserved.</p>
-      <a class="text-link light-link" href="#home">Back to top ↑</a>
+      <a class="text-link light-link" href="#home">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
   <script src="script.js"></script>
